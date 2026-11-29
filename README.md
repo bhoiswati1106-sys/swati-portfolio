@@ -30,7 +30,7 @@ I'm Swati Bhoi, a BCA student and frontend web developer from Modasa, Gujarat. I
 
 | Project | Tech |
 |---|---|
-| [E-Commerce Admin Dashboard](https://bhoiswati1106-sys.github.io/ecommerce-admin-dashboard/) | HTML5, CSS3, CSS Grid, Flexbox |
+| [E-Commerce Admin Dashboard](https://bhoiswati1106-sys.github.io/ecommerce-admin-dashboard/) | HTML5, CSS3, JavaScript, DOM Manipulation, CSS Grid, Flexbox |
 | [GitHub User Explorer](https://bhoiswati1106-sys.github.io/github-user-explorer/) | HTML5, CSS3, JavaScript, Fetch API, GitHub REST API |
 | [IRCTC Accessibility Audit](https://github.com/bhoiswati1106-sys/irctc-accessibility-audit-) | Lighthouse, Keyboard Testing |
 | [Weather App](https://bhoiswati1106-sys.github.io/weather-app/) | HTML5, CSS3, JavaScript, Fetch API |
